@@ -1,0 +1,21 @@
+{
+  "name": "autosm",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "gen:template": "node scripts/build-base-svg.mjs",
+    "gen:chrome": "node scripts/build-story-chrome.mjs",
+    "gen": "npm run gen:template && npm run gen:chrome"
+  },
+  "devDependencies": {
+    "typescript": "~5.7.2",
+    "vite": "^5.4.11"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13"
+  }
+}
