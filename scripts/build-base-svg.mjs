@@ -63,5 +63,5 @@ function main() {
   console.log("Wrote", out, `(${Math.round(svg.length / 1024)} KB)`);
   console.log("Tip: run npm run gen:chrome to refresh public/story-chrome.svg for the HTML template.");
 }
-
+ 
 main();
