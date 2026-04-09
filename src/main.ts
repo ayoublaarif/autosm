@@ -29,14 +29,14 @@ function createStoryRoot(): HTMLDivElement {
       <div class="story-product-name-wrap">
         <p class="story-product-name" id="story-product-name"></p>
       </div>
-      <div class="story-new-price-wrap">
-        <p class="story-new-price" id="story-new-price"></p>
-      </div>
       <div class="story-old-price-wrap">
         <p class="story-old-price" id="story-old-price"></p>
       </div>
       <div class="story-store-wrap">
         <p class="story-store" id="story-store"></p>
+      </div>
+      <div class="story-new-price-wrap">
+        <p class="story-new-price" id="story-new-price"></p>
       </div>
     </div>
   `;

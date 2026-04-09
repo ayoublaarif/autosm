@@ -2,26 +2,18 @@
 
 #concli-story-root.story-root {
   position: relative;
+  isolation: isolate;
   width: 1080px;
   height: 1920px;
   background: #fff;
   overflow: hidden;
   flex-shrink: 0;
   color: #002008;
-  font-family: "Instrument Sans", system-ui, sans-serif;
+  font-family: "Instrument Sans", sans-serif;
   font-weight: 400;
   font-variation-settings: "wght" 400, "wdth" 100;
   letter-spacing: -0.04em;
   -webkit-font-smoothing: antialiased;
-}
-
-/* Explicit family on copy so inheritance isn’t ambiguous in DevTools / embeds */
-.story-root .story-product-name,
-.story-root .story-new-price,
-.story-root .story-old-price,
-.story-root .story-store {
-  font-family: "Instrument Sans", system-ui, sans-serif;
-  font-variation-settings: "wght" 400, "wdth" 100;
 }
 
 .story-root .story-chrome-img {
@@ -41,6 +33,7 @@
   width: 451px;
   height: 560px;
   object-fit: cover;
+  mix-blend-mode: darken;
   z-index: 1;
   display: block;
 }
@@ -48,7 +41,7 @@
 .story-root .story-dynamic {
   position: absolute;
   inset: 0;
-  z-index: 2;
+  z-index: 5;
   pointer-events: none;
 }
 
@@ -63,6 +56,7 @@
   justify-content: center;
   padding: 0 40px 0;
   box-sizing: border-box;
+  z-index: 0;
 }
 
 .story-root .story-product-name {
@@ -72,9 +66,9 @@
   font-weight: 400;
   text-align: center;
   max-width: 1000px;
-  font-variant-numeric: tabular-nums;
 }
 
+/* Hero price last in DOM + z-index so it always paints above chrome/orange pill. */
 .story-root .story-new-price-wrap {
   position: absolute;
   left: 0;
@@ -86,6 +80,7 @@
   justify-content: center;
   padding: 0 24px 0;
   box-sizing: border-box;
+  z-index: 2;
 }
 
 .story-root .story-new-price {
@@ -94,7 +89,6 @@
   line-height: 1;
   font-weight: 400;
   text-align: center;
-  font-variant-numeric: tabular-nums;
 }
 
 .story-root .story-old-price-wrap {
@@ -109,6 +103,7 @@
   padding-left: 56px;
   padding-right: 48px;
   box-sizing: border-box;
+  z-index: 0;
 }
 
 .story-root .story-old-price {
@@ -116,7 +111,6 @@
   font-size: 56px;
   line-height: 1.1;
   font-weight: 400;
-  font-variant-numeric: tabular-nums;
 }
 
 .story-root .story-store-wrap {
@@ -131,6 +125,7 @@
   padding-left: 56px;
   padding-right: 48px;
   box-sizing: border-box;
+  z-index: 1;
 }
 
 .story-root .story-store {

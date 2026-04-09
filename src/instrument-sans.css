@@ -1,20 +1,21 @@
-/* Instrument Sans is loaded in index.html (Google Fonts). Your repo had no
-   public/fonts/*.ttf files (only OFL.txt), so local @font-face URLs 404’d and
-   the browser fell back to system sans-serif.
+/* Local variable fonts — file names avoid commas (commas break some url() parsers). */
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("/fonts/InstrumentSans-Variable-Roman.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
 
-   Offline / self-hosted: add InstrumentSans-Variable-Roman.ttf (and Italic if
-   needed) under public/fonts/, then replace the Google link in index.html with:
-
-   @font-face {
-     font-family: "Instrument Sans";
-     src: url("/fonts/InstrumentSans-Variable-Roman.ttf") format("truetype");
-     font-weight: 400 700;
-     font-style: normal;
-     font-display: swap;
-   }
-*/
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("/fonts/InstrumentSans-Variable-Italic.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}
 
 #concli-story-root {
-  font-family: "Instrument Sans", system-ui, sans-serif;
+  font-family: "Instrument Sans", sans-serif;
   font-variation-settings: "wght" 400, "wdth" 100;
 }
